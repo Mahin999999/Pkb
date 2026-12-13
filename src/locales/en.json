@@ -1,0 +1,257 @@
+{
+  "nav": {
+    "home": "Home",
+    "works": "Works",
+    "about": "About",
+    "skills": "Skills",
+    "contact": "Contact",
+    "hireMe": "Hire Me",
+    "admin": "Admin",
+    "services": "Services"
+  },
+  "hero": {
+    "roleLabel": "Professional Video Editor",
+    "availableLabel": "Available for Projects",
+    "limitedLabel": "Limited Slots Available",
+    "bookedLabel": "Currently Booked",
+    "headline": "TURNING RAW FOOTAGE INTO STORIES.",
+    "subtext": "I'm MAHIN, a creative video editor passionate about transforming ordinary footage into engaging visual experiences.",
+    "tagline": "Turning raw footage into stories ✌️",
+    "playShowreel": "Play Showreel",
+    "viewWork": "View My Work",
+    "hireMe": "Hire Me",
+    "scrollDown": "Scroll to explore"
+  },
+  "works": {
+    "kicker": "Selected Portfolio",
+    "title": "Featured Projects",
+    "subtitle": "Curated edits across YouTube storytelling, vertical reels, commercials, and motion design.",
+    "all": "All Projects",
+    "youtube": "YouTube Videos",
+    "reels": "Reels & Shorts",
+    "cinematic": "Cinematic Videos",
+    "motion": "Motion Graphics",
+    "commercial": "Commercial Videos",
+    "watchProject": "Watch Project",
+    "sampleNote": "Sample Project",
+    "featured": "Featured",
+    "emptyTitle": "No projects published yet",
+    "emptySubtitle": "New video projects added from the Admin Studio will appear here."
+  },
+  "youtube": {
+    "kicker": "Long-Form Storytelling",
+    "title": "YouTube Editing Showcase",
+    "subtitle": "Retention-driven pacing, crisp sound design, and narrative flow built for modern YouTube channels."
+  },
+  "reels": {
+    "kicker": "Vertical 9:16 Cuts",
+    "title": "Reels & Shorts Showcase",
+    "subtitle": "High-impact vertical edits crafted for Instagram Reels, YouTube Shorts, and TikTok."
+  },
+  "motion": {
+    "kicker": "Design & Rhythm",
+    "title": "Motion Graphics & Animation",
+    "subtitle": "Kinetic typography, logo animations, clean transitions, and custom visual effects compositions.",
+    "seeMore": "About Motion",
+    "showLess": "Show Less"
+  },
+  "about": {
+    "kicker": "About MAHIN",
+    "headline": "BEHIND EVERY FRAME, THERE'S A STORY.",
+    "experienceLabel": "Experience Level",
+    "philosophyLabel": "Creative Philosophy",
+    "cta": "Start a Conversation",
+    "showAbout": "About Me",
+    "hideAbout": "Show Less"
+  },
+  "skills": {
+    "kicker": "Craft & Toolkit",
+    "title": "Skills & Software Expertise",
+    "subtitle": "Core post-production disciplines and editing software used across daily client projects.",
+    "disciplines": "Editing Disciplines",
+    "software": "Software Stack",
+    "seeSkills": "See Skill",
+    "hideSkills": "Show Less"
+  },
+  "boxes": {
+    "kicker": "Studio Dossier",
+    "title": "Explore About, Skills & Motion",
+    "subtitle": "About and Skills are open below — tap a header to close or reopen either one.",
+    "aboutName": "About Me",
+    "skillsName": "Skills",
+    "motionName": "Motion Graphics",
+    "tapToOpen": "Tap to open",
+    "packBack": "Close"
+  },
+  "contact": {
+    "kicker": "Start a Project",
+    "headline": "HAVE A PROJECT IN MIND?",
+    "subtext": "Let's turn your ideas into something worth watching.",
+    "whatsappBtn": "Message on WhatsApp",
+    "emailBtn": "Send an Email",
+    "facebookBtn": "Facebook Profile",
+    "form": {
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Your full name",
+      "email": "Email Address",
+      "emailPlaceholder": "you@example.com",
+      "projectType": "Project Type",
+      "selectProjectType": "Select project type",
+      "budgetRange": "Budget Range (Optional)",
+      "budgetPlaceholder": "e.g. $150 - $500 or BDT 15,000+",
+      "preferredDeadline": "Preferred Deadline (Optional)",
+      "deadlinePlaceholder": "e.g. Within 7 days",
+      "description": "Project Description",
+      "descriptionPlaceholder": "Share your footage details, video length, reference style, or goals...",
+      "submit": "Send Inquiry",
+      "sending": "Sending...",
+      "successTitle": "Message sent — I'll reply soon",
+      "successBody": "Thank you for reaching out. MAHIN will review your project brief and reply shortly.",
+      "validationName": "Please enter at least 2 characters for your full name.",
+      "validationEmail": "Please enter a valid email address.",
+      "validationType": "Please choose a project type.",
+      "validationDescription": "Please describe your project (at least 10 characters).",
+      "sendError": "Could not send your message right now.",
+      "fallbackTitle": "Send it directly instead",
+      "fallbackBody": "Your details are filled in — tap Email or WhatsApp below and your inquiry reaches MAHIN right away."
+    },
+    "projectTypes": {
+      "youtube": "YouTube Long-Form Video",
+      "reels": "Reels / Shorts / TikTok",
+      "cinematic": "Cinematic / Documentary",
+      "motion": "Motion Graphics & Logo Animation",
+      "commercial": "Commercial / Brand Ad",
+      "other": "Other Video Project"
+    },
+    "youtubeChannel": "YouTube Channel",
+    "instagramProfile": "Instagram Profile",
+    "youtubeWord": "YouTube",
+    "instagramWord": "Instagram",
+    "channelWord": "Channel",
+    "profileWord": "Profile",
+    "facebookLabel": "Facebook"
+  },
+  "footer": {
+    "quickLinks": "Navigation",
+    "connect": "Connect",
+    "backToTop": "Back to Top",
+    "adminLogin": "Admin Studio",
+    "rights": "All rights reserved."
+  },
+  "latest": {
+    "kicker": "Latest Release",
+    "title": "Latest Project",
+    "subtitle": "Watch my most recent edit straight from the timeline.",
+    "watchVideo": "Watch Video",
+    "pauseVideo": "Pause Video",
+    "openDrive": "Open in Google Drive",
+    "retry": "Retry Playback"
+  },
+  "video": {
+    "close": "Close Player",
+    "loading": "Loading video player...",
+    "unsupported": "This video link could not be loaded safely.",
+    "openExternal": "Open in Google Drive"
+  },
+  "whatsapp": {
+    "ariaLabel": "Chat with MAHIN on WhatsApp"
+  },
+  "motionSample": {
+    "kicker": "Design & Rhythm",
+    "title": "Motion Graphics & Animation",
+    "subtitle": "Kinetic typography, logo animations, clean transitions, and custom visual effects compositions.",
+    "cardTitle": "Amla Health Video — Liquid Glass Motion Graphics",
+    "cardTag": "Motion Graphics & Animation · YouTube / Facebook",
+    "duration": "01:32",
+    "description": "A 92-second Bengali health video edited end-to-end: premium liquid-glass panels, word-synced kinetic captions, realistic topic visuals, benefit tracker, and a synced glass-and-whoosh soundscape over a cleaned voice track. 1920×1080, 30fps.",
+    "comingSoon": "Sample video coming soon",
+    "comingSoonBody": "The full motion-graphics sample is being published — check back shortly.",
+    "playLabel": "Play sample"
+  },
+  "services": {
+    "kicker": "What I Do",
+    "title": "Services",
+    "subtitle": "End-to-end video editing for creators, brands, and storytellers.",
+    "items": [
+      {
+        "title": "YouTube Long-Form Editing",
+        "bullets": [
+          "Retention-driven pacing and structure",
+          "Clean cuts, J/L-cuts, and punch-ins",
+          "Sound design and music sync",
+          "Captions and chapter-ready exports"
+        ]
+      },
+      {
+        "title": "Reels / Shorts / TikTok",
+        "bullets": [
+          "Platform-native 9:16 vertical cuts",
+          "Hook-first openings in the first seconds",
+          "Kinetic captions and subtitles",
+          "Fast turnaround social exports"
+        ]
+      },
+      {
+        "title": "Motion Graphics & Animation",
+        "bullets": [
+          "Kinetic typography and lower thirds",
+          "Logo stings and animated titles",
+          "Liquid-glass panels and transitions",
+          "Custom visual effects compositions"
+        ]
+      },
+      {
+        "title": "Commercial / Promo Videos",
+        "bullets": [
+          "Product and brand promo edits",
+          "Animated counters and callouts",
+          "Documentary-style pacing",
+          "Broadcast-ready finishing and mastering"
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "kicker": "Packages",
+    "title": "Pricing",
+    "subtitle": "Pick a package that fits your project, then send a quick inquiry for an exact quote.",
+    "note": "Final quote depends on footage length and complexity.",
+    "cta": "Request a Quote",
+    "packages": [
+      {
+        "name": "Reels & Shorts",
+        "tagline": "Vertical social edits",
+        "features": [
+          "9:16 Reels, Shorts, and TikTok cuts",
+          "Kinetic captions included",
+          "Hook-first pacing",
+          "Social-ready exports"
+        ]
+      },
+      {
+        "name": "YouTube Long-Form",
+        "tagline": "Full-length channel videos",
+        "features": [
+          "Retention-driven structure and pacing",
+          "Sound design and color grade",
+          "Captions and chapters",
+          "Thumbnail-ready finishing"
+        ]
+      },
+      {
+        "name": "Motion Graphics & Premium",
+        "tagline": "Animation-led and commercial work",
+        "features": [
+          "Kinetic typography and logo animation",
+          "Liquid-glass panels and transitions",
+          "Commercial and promo finishing",
+          "Priority revisions and mastering"
+        ]
+      }
+    ]
+  },
+  "testimonials": {
+    "kicker": "Kind Words",
+    "title": "Testimonials"
+  }
+}
